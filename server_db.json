@@ -1,0 +1,368 @@
+{
+  "tenants": [
+    {
+      "id": "retro-bazaar",
+      "name": "Retro Bazaar BD",
+      "businessType": "Clothing & Handcrafted Goods",
+      "ownerName": "Nafis Ahmed",
+      "ownerEmail": "nafis@retrobazaar.com",
+      "language": "Bengali & English",
+      "currency": "BDT",
+      "deliveryCharge": 80,
+      "deliveryAreas": "Dhaka City (80 BDT), Outside Dhaka (150 BDT)",
+      "officeHours": "10:00 AM - 10:00 PM",
+      "policies": "No cash refunds. 7-day size exchanges are fully supported for unworn clothing with intact price tags.",
+      "faqs": "Q: How long does delivery take?\nA: Dhaka inside takes 48 hours, outside takes 3-4 days.\nQ: Do you support Cash on Delivery?\nA: Yes, inside Dhaka and major district towns.",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    },
+    {
+      "id": "gadget-cave",
+      "name": "Gadget Cave",
+      "businessType": "Smart Tech & Accessories",
+      "ownerName": "Tasnim Alam",
+      "ownerEmail": "tasnim@gadgetcave.com",
+      "language": "Bengali & English",
+      "currency": "BDT",
+      "deliveryCharge": 60,
+      "deliveryAreas": "Dhaka (60 BDT), Chittagong (100 BDT), Other Districts (130 BDT)",
+      "officeHours": "09:00 AM - 09:00 PM",
+      "policies": "1-year official brand warranty on certified products. 3-day money back for manufacturing defects.",
+      "faqs": "Q: Are your products authentic?\nA: Yes, 100% genuine products with legal import tags.\nQ: Can I test product upon delivery?\nA: Yes, package check is supported under delivery agent presence.",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "tenantId": null,
+      "email": "admin@socialflow.com",
+      "name": "SocialFlow Admin",
+      "role": "super_admin",
+      "status": "active"
+    },
+    {
+      "id": "u2",
+      "tenantId": "retro-bazaar",
+      "email": "owner@retrobazaar.com",
+      "name": "Nafis Ahmed",
+      "role": "tenant_owner",
+      "status": "active"
+    },
+    {
+      "id": "u3",
+      "tenantId": "gadget-cave",
+      "email": "owner@gadgetcave.com",
+      "name": "Tasnim Alam",
+      "role": "tenant_owner",
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "tenantId": "retro-bazaar",
+      "name": "Vintage Denim Jacket",
+      "price": 2450,
+      "stock": 15,
+      "category": "Outerwear",
+      "description": "Classic heavy wash indigo denim jacket with secure brass buttons and internal utility pockets. Tailored fit.",
+      "imageUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    },
+    {
+      "id": "p2",
+      "tenantId": "retro-bazaar",
+      "name": "Boho Handloomed Kurti",
+      "price": 1850,
+      "stock": 25,
+      "category": "Ethnic Wear",
+      "description": "Hand-woven organic cotton with traditional Bangladeshi crimson floral embroidery. High comfort fabric.",
+      "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    },
+    {
+      "id": "p3",
+      "tenantId": "retro-bazaar",
+      "name": "Distressed Slim Jeans",
+      "price": 1650,
+      "stock": 18,
+      "category": "Pants",
+      "description": "Comfort elastic stretch heavy-wash denim pants featuring clean hand-carved distressed knee details.",
+      "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    },
+    {
+      "id": "p4",
+      "tenantId": "gadget-cave",
+      "name": "AeroPods Pro Wireless",
+      "price": 3200,
+      "stock": 42,
+      "category": "Audio",
+      "description": "Premium active noise cancellation wireless earbuds with transparency mode and spatial smart-audio chip.",
+      "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    },
+    {
+      "id": "p5",
+      "tenantId": "gadget-cave",
+      "name": "Anker PowerCore 20K",
+      "price": 4500,
+      "stock": 12,
+      "category": "Power Accessories",
+      "description": "Ultra-thin 20,000mAh battery block supporting dual USB-C 22.5W hyper charging and smart safety sensors.",
+      "imageUrl": "https://images.unsplash.com/photo-1609592424109-dd9892f1b17c?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    },
+    {
+      "id": "p6",
+      "tenantId": "gadget-cave",
+      "name": "Smart Watch Series X",
+      "price": 5800,
+      "stock": 8,
+      "category": "Wearables",
+      "description": "Retina AMOLED high brightness touch screen with active GPS tracking, heartbeat analysis and premium wrist strap.",
+      "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-12-22T20:22:22.751Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1001",
+      "tenantId": "retro-bazaar",
+      "customerName": "Sabbir Rahman",
+      "customerPhone": "01712345678",
+      "customerAddress": "House 12, Road 4, Dhanmondi, Dhaka.",
+      "status": "pending",
+      "items": [
+        {
+          "productId": "p1",
+          "productName": "Vintage Denim Jacket",
+          "price": 2450,
+          "quantity": 1
+        }
+      ],
+      "notes": "Please call before delivery",
+      "totalAmount": 2530,
+      "createdAt": "2026-12-22T17:22:22.751Z",
+      "emailSent": false
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-retro-1",
+      "tenantId": "retro-bazaar",
+      "customerName": "Sabbir Rahman",
+      "customerPhone": "01712345678",
+      "lastMessage": "Ji confirm",
+      "lastMessageAt": "2026-12-22T17:22:22.751Z",
+      "unread": true,
+      "messages": [
+        {
+          "id": "m1",
+          "sender": "customer",
+          "text": "Assalamu Alaikum! Apnader vintage denim jacket stock e ache?",
+          "createdAt": "2026-12-22T16:52:22.751Z"
+        },
+        {
+          "id": "m2",
+          "sender": "bot",
+          "text": "Walaikum Assalamu! Ji, amader Vintage Denim Jacket ti stock e ache. Price 2,450 BDT.",
+          "createdAt": "2026-12-22T16:58:22.751Z"
+        },
+        {
+          "id": "m3",
+          "sender": "customer",
+          "text": "Acha, size M hobe?",
+          "createdAt": "2026-12-22T17:04:22.751Z"
+        },
+        {
+          "id": "m4",
+          "sender": "bot",
+          "text": "Ji Sabbir, amader Denim Jacket er M size stock e available ache.",
+          "createdAt": "2026-12-22T17:07:22.751Z"
+        },
+        {
+          "id": "m5",
+          "sender": "customer",
+          "text": "Ami nite chai. Order kibhabe korbo?",
+          "createdAt": "2026-12-22T17:10:22.751Z"
+        },
+        {
+          "id": "m6",
+          "sender": "bot",
+          "text": "Ji, order nite amader apnar details lagbe. Anugraho kore apnar Full Name janaben.",
+          "createdAt": "2026-12-22T17:11:34.751Z"
+        },
+        {
+          "id": "m7",
+          "sender": "customer",
+          "text": "Ami Sabbir Rahman.",
+          "createdAt": "2026-12-22T17:13:22.751Z"
+        },
+        {
+          "id": "m8",
+          "sender": "bot",
+          "text": "Dhanyabad Sabbir Rahman. Ebar apnar Phone Number ti din.",
+          "createdAt": "2026-12-22T17:15:10.751Z"
+        },
+        {
+          "id": "m9",
+          "sender": "customer",
+          "text": "01712345678",
+          "createdAt": "2026-12-22T17:16:22.751Z"
+        },
+        {
+          "id": "m10",
+          "sender": "bot",
+          "text": "Dhanyabad Sabbir Rahman. Ebar apnar Delivery Address ti janaben.",
+          "createdAt": "2026-12-22T17:17:34.751Z"
+        },
+        {
+          "id": "m11",
+          "sender": "customer",
+          "text": "House 12, Road 4, Dhanmondi, Dhaka.",
+          "createdAt": "2026-12-22T17:19:22.751Z"
+        },
+        {
+          "id": "m12",
+          "sender": "bot",
+          "text": "Ami order summary ti bolchi:\n- Product: Vintage Denim Jacket (Qty: 1)\n- Name: Sabbir Rahman\n- Phone: 01712345678\n- Address: House 12, Road 4, Dhanmondi, Dhaka\n- Total: 2,450 BDT + Delivery 80 BDT = 2,530 BDT.\n\nApni ki order ti confirm korte chan?",
+          "createdAt": "2026-12-22T17:20:34.751Z"
+        },
+        {
+          "id": "m13",
+          "sender": "customer",
+          "text": "Ji confirm",
+          "createdAt": "2026-12-22T17:22:22.751Z"
+        }
+      ]
+    },
+    {
+      "id": "conv-gadget-1",
+      "tenantId": "gadget-cave",
+      "customerName": "Abrar Fahim",
+      "customerPhone": "01887654321",
+      "lastMessage": "Wireless earbuds warranty ache?",
+      "lastMessageAt": "2026-12-22T08:22:22.751Z",
+      "unread": false,
+      "messages": [
+        {
+          "id": "m21",
+          "sender": "customer",
+          "text": "AeroPods Pro warranty koto diner?",
+          "createdAt": "2026-12-22T08:22:22.751Z"
+        },
+        {
+          "id": "m22",
+          "sender": "bot",
+          "text": "Hello Abrar! Gadget Cave high-quality gadgets sell kore. AeroPods Pro er sathe apni pacchen 1-year official brand warranty. Technical issues hole amra fully handle korbo.",
+          "createdAt": "2026-12-22T08:28:22.751Z"
+        }
+      ]
+    }
+  ],
+  "botConfigs": [
+    {
+      "tenantId": "retro-bazaar",
+      "enabled": true,
+      "mode": "auto",
+      "tone": "Polite & Warm (Bengali default)",
+      "brandPersonality": "Helpful and heritage-focused apparel curator"
+    },
+    {
+      "tenantId": "gadget-cave",
+      "enabled": true,
+      "mode": "hybrid",
+      "tone": "Professional & Technical",
+      "brandPersonality": "Expert technical advisor and fast support"
+    }
+  ],
+  "smtpConfigs": [
+    {
+      "tenantId": "retro-bazaar",
+      "host": "smtp.retrobazaar.com",
+      "port": 587,
+      "secure": false,
+      "user": "billing@retrobazaar.com",
+      "senderName": "Retro Bazaar Invoices",
+      "status": "verified"
+    },
+    {
+      "tenantId": "gadget-cave",
+      "host": "smtp.gmail.com",
+      "port": 465,
+      "secure": true,
+      "user": "sales@gadgetcave.com",
+      "senderName": "Gadget Cave Billing",
+      "status": "verified"
+    }
+  ],
+  "facebookConfigs": [
+    {
+      "tenantId": "retro-bazaar",
+      "pageName": "Retro Bazaar BD Facebook Page",
+      "pageId": "109848172635411",
+      "accessToken": "EAAD...ZBA1",
+      "webhookVerified": true
+    },
+    {
+      "tenantId": "gadget-cave",
+      "pageName": "Gadget Cave Store",
+      "pageId": "202391283921210",
+      "accessToken": "EAAG...KBL2",
+      "webhookVerified": true
+    }
+  ],
+  "apiUsageLogs": [
+    {
+      "id": "log-1",
+      "tenantId": "retro-bazaar",
+      "type": "gemini",
+      "timestamp": "2026-12-22T20:22:22.751Z",
+      "status": "success",
+      "details": "Prompt processed successfully using model gemini-3.5-flash."
+    },
+    {
+      "id": "log-2",
+      "tenantId": "gadget-cave",
+      "type": "gemini",
+      "timestamp": "2026-12-22T20:22:22.751Z",
+      "status": "success",
+      "details": "Warranty query answered efficiently."
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit-1",
+      "userId": "u2",
+      "userName": "Nafis Ahmed",
+      "action": "Update Bot Config",
+      "timestamp": "2026-12-22T20:22:22.751Z",
+      "details": "Changed AI tone to Polite & Warm"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "tenantId": "retro-bazaar",
+      "name": "Sabbir Rahman",
+      "phone": "01712345678",
+      "email": "sabbir@gmail.com",
+      "address": "House 12, Road 4, Dhanmondi, Dhaka.",
+      "totalSpent": 2530,
+      "ordersCount": 1,
+      "createdAt": "2026-12-22T17:22:22.751Z"
+    },
+    {
+      "id": "cust-2",
+      "tenantId": "gadget-cave",
+      "name": "Abrar Fahim",
+      "phone": "01887654321",
+      "email": "abrar.fahim@yahoo.com",
+      "address": "Banani, Dhaka",
+      "totalSpent": 0,
+      "ordersCount": 0,
+      "createdAt": "2026-12-22T08:22:22.751Z"
+    }
+  ]
+}

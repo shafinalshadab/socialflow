@@ -1,0 +1,8 @@
+{
+  "name": "SocialFlow by Shafin Al Shadab",
+  "description": "An AI-powered multi-tenant customer messaging and automation platform that connects communication channels with intelligent Gemini-powered assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
